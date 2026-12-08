@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/pixelunion/postcss-easy-import",
   "dependencies": {
-    "globby": "^6.1.0",
+    "globby": "^16.2.4",
     "is-glob": "^4.0.0",
     "lodash": "^4.17.4",
     "object-assign": "^4.0.1",
@@ -27,8 +27,8 @@
     "resolve": "^1.1.7"
   },
   "devDependencies": {
-    "ava": "^0.19.1",
-    "eslint": "^3.11.1",
+    "ava": "^8.6.0",
+    "eslint": "^10.16.0",
     "eslint-config-postcss": "^2.0.0"
   },
   "files": [
